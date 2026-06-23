@@ -5,8 +5,7 @@ An AI-powered healthcare chatbot built using Streamlit, Groq GPT-OSS-120B, and S
 🌐 Live Demo
 
 🔗 Try the application here:
-https://your-streamlit-app-url.streamlit.app
-
+https://phk-healthcare-ai-assistant-m88xercqnl9uqdask6dmnd.streamlit.app/
 
 ## 📌 Project Overview
 
